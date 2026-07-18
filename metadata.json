@@ -1,0 +1,6 @@
+{
+  "name": "Lookalike",
+  "description": "A premium Metallic Glass AI visualization platform that helps creators, designers, and builders externalize, refine, and evolve their imagination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
